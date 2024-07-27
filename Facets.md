@@ -1,0 +1,1 @@
+Every living thing has Facets, which determine how efficiently it can carry out certain actions. Mechanically, this is how players can 'level up' - by consuming life dust to refine their facets (up to a maximum of 218). The six facets are [Vitality], Stamina, Instinct, Strength, Insight, and Steadiness.
